@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickShop - E-Commerce Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header>
+        <div class="logo">QuickShop 🛒</div>
+        <div class="cart-icon" style="cursor: pointer;">
+            <span>Cart: </span>
+            <span id="cart-count">0</span>
+            <span id="cart-total">($0)</span>
+        </div>
+    </header>
+
+    <!-- Main Products Container -->
+    <main class="products-container">
+        <!-- Product 1 -->
+        <div class="product-card">
+            <div class="product-img">🎧</div>
+            <h3>Wireless Headphones</h3>
+            <p class="price">$50</p>
+            <button class="add-to-cart-btn" data-price="50">Add to Cart</button>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card">
+            <div class="product-img">⌚</div>
+            <h3>Smart Watch</h3>
+            <p class="price">$120</p>
+            <button class="add-to-cart-btn" data-price="120">Add to Cart</button>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card">
+            <div class="product-img">👟</div>
+            <h3>Running Shoes</h3>
+            <p class="price">$80</p>
+            <button class="add-to-cart-btn" data-price="80">Add to Cart</button>
+        </div>
+    </main>
+
+    <!-- Cart Modal (Popup Window) -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-modal">&times;</span>
+            <h2>Your Shopping Cart 🛒</h2>
+            <hr style="margin: 1rem 0; border: 0.5px solid #eee;">
+            
+            <p class="modal-text">Total Items Added: <strong id="modal-items">0</strong></p>
+            <p class="modal-text">Total Payable Amount: <strong id="modal-price">$0</strong></p>
+            
+            <hr style="margin: 1rem 0; border: 0.5px solid #eee;">
+            
+            <form id="checkout-form" style="text-align: left;">
+                <label style="font-weight: 600; font-size: 0.9rem; display: block; margin-bottom: 5px;">Full Name *</label>
+                <input type="text" id="cust-name" placeholder="Enter your name" required style="width: 100%; padding: 0.6rem; margin-bottom: 1rem; border: 1px solid #ccc; border-radius: 6px;">
+
+                <label style="font-weight: 600; font-size: 0.9rem; display: block; margin-bottom: 5px;">Phone Number *</label>
+                <input type="tel" id="cust-phone" placeholder="Enter your phone number" required style="width: 100%; padding: 0.6rem; margin-bottom: 1rem; border: 1px solid #ccc; border-radius: 6px;">
+
+                <label style="font-weight: 600; font-size: 0.9rem; display: block; margin-bottom: 5px;">Shipping Address *</label>
+                <textarea id="cust-address" rows="3" placeholder="Enter your full delivery address" required style="width: 100%; padding: 0.6rem; margin-bottom: 1rem; border: 1px solid #ccc; border-radius: 6px; resize: none;"></textarea>
+
+                <button type="submit" id="checkout-btn" class="checkout-btn">Place Order 🚀</button>
+            </form>
+        </div>
+    </div>
+    <!-- Script file linked at the very end of body -->
+    <script src="script.js"></script>
+</body>
+</html>
